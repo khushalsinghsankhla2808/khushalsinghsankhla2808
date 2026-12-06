@@ -3286,7 +3286,7 @@
     <g id="c19r6">
       <!-- base rect -->
       <rect x="294" y="136" width="11" height="11" rx="2" ry="2"
-            fill="#161b22">
+            fill="#0e4429">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -3304,6 +3304,16 @@
                  begin="0.475s" dur="0.210s"
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
+      </rect>
+      <!-- glint overlay -->
+      <rect x="294" y="136" width="11" height="11" rx="2" ry="2"
+            fill="url(#glint-grad)" opacity="0" pointer-events="none">
+        <animate attributeName="opacity"
+                 values="0;0.95;0"
+                 keyTimes="0;0.4;1"
+                 begin="0.775s" dur="0.250s"
+                 fill="freeze" calcMode="spline"
+                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
       </rect>
     </g>
     <g id="c20r0">
@@ -3447,7 +3457,7 @@
     <g id="c20r6">
       <!-- base rect -->
       <rect x="308" y="136" width="11" height="11" rx="2" ry="2"
-            fill="#0e4429">
+            fill="#161b22">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -3465,16 +3475,6 @@
                  begin="0.500s" dur="0.210s"
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
-      </rect>
-      <!-- glint overlay -->
-      <rect x="308" y="136" width="11" height="11" rx="2" ry="2"
-            fill="url(#glint-grad)" opacity="0" pointer-events="none">
-        <animate attributeName="opacity"
-                 values="0;0.95;0"
-                 keyTimes="0;0.4;1"
-                 begin="0.800s" dur="0.250s"
-                 fill="freeze" calcMode="spline"
-                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
       </rect>
     </g>
     <g id="c21r0">
@@ -3986,7 +3986,7 @@
     <g id="c24r1">
       <!-- base rect -->
       <rect x="364" y="66" width="11" height="11" rx="2" ry="2"
-            fill="#161b22">
+            fill="#0e4429">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -4005,11 +4005,21 @@
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
       </rect>
+      <!-- glint overlay -->
+      <rect x="364" y="66" width="11" height="11" rx="2" ry="2"
+            fill="url(#glint-grad)" opacity="0" pointer-events="none">
+        <animate attributeName="opacity"
+                 values="0;0.95;0"
+                 keyTimes="0;0.4;1"
+                 begin="1.025s" dur="0.250s"
+                 fill="freeze" calcMode="spline"
+                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
+      </rect>
     </g>
     <g id="c24r2">
       <!-- base rect -->
       <rect x="364" y="80" width="11" height="11" rx="2" ry="2"
-            fill="#161b22">
+            fill="#39d353" filter="url(#glow-green)">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -4027,6 +4037,16 @@
                  begin="0.700s" dur="0.210s"
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
+      </rect>
+      <!-- glint overlay -->
+      <rect x="364" y="80" width="11" height="11" rx="2" ry="2"
+            fill="url(#glint-grad)" opacity="0" pointer-events="none">
+        <animate attributeName="opacity"
+                 values="0;0.95;0"
+                 keyTimes="0;0.4;1"
+                 begin="1.000s" dur="0.250s"
+                 fill="freeze" calcMode="spline"
+                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
       </rect>
     </g>
     <g id="c24r3">
@@ -4147,7 +4167,7 @@
     <g id="c25r1">
       <!-- base rect -->
       <rect x="378" y="66" width="11" height="11" rx="2" ry="2"
-            fill="#0e4429">
+            fill="#161b22">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -4166,21 +4186,11 @@
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
       </rect>
-      <!-- glint overlay -->
-      <rect x="378" y="66" width="11" height="11" rx="2" ry="2"
-            fill="url(#glint-grad)" opacity="0" pointer-events="none">
-        <animate attributeName="opacity"
-                 values="0;0.95;0"
-                 keyTimes="0;0.4;1"
-                 begin="1.050s" dur="0.250s"
-                 fill="freeze" calcMode="spline"
-                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
-      </rect>
     </g>
     <g id="c25r2">
       <!-- base rect -->
       <rect x="378" y="80" width="11" height="11" rx="2" ry="2"
-            fill="#39d353" filter="url(#glow-green)">
+            fill="#161b22">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -4198,16 +4208,6 @@
                  begin="0.725s" dur="0.210s"
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
-      </rect>
-      <!-- glint overlay -->
-      <rect x="378" y="80" width="11" height="11" rx="2" ry="2"
-            fill="url(#glint-grad)" opacity="0" pointer-events="none">
-        <animate attributeName="opacity"
-                 values="0;0.95;0"
-                 keyTimes="0;0.4;1"
-                 begin="1.025s" dur="0.250s"
-                 fill="freeze" calcMode="spline"
-                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
       </rect>
     </g>
     <g id="c25r3">
@@ -4236,7 +4236,7 @@
     <g id="c25r4">
       <!-- base rect -->
       <rect x="378" y="108" width="11" height="11" rx="2" ry="2"
-            fill="#161b22">
+            fill="#0e4429">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -4254,6 +4254,16 @@
                  begin="0.675s" dur="0.210s"
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
+      </rect>
+      <!-- glint overlay -->
+      <rect x="378" y="108" width="11" height="11" rx="2" ry="2"
+            fill="url(#glint-grad)" opacity="0" pointer-events="none">
+        <animate attributeName="opacity"
+                 values="0;0.95;0"
+                 keyTimes="0;0.4;1"
+                 begin="0.975s" dur="0.250s"
+                 fill="freeze" calcMode="spline"
+                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
       </rect>
     </g>
     <g id="c25r5">
@@ -4305,7 +4315,7 @@
     <g id="c26r0">
       <!-- base rect -->
       <rect x="392" y="52" width="11" height="11" rx="2" ry="2"
-            fill="#161b22">
+            fill="#0e4429">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -4323,6 +4333,16 @@
                  begin="0.800s" dur="0.210s"
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
+      </rect>
+      <!-- glint overlay -->
+      <rect x="392" y="52" width="11" height="11" rx="2" ry="2"
+            fill="url(#glint-grad)" opacity="0" pointer-events="none">
+        <animate attributeName="opacity"
+                 values="0;0.95;0"
+                 keyTimes="0;0.4;1"
+                 begin="1.100s" dur="0.250s"
+                 fill="freeze" calcMode="spline"
+                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
       </rect>
     </g>
     <g id="c26r1">
@@ -4374,7 +4394,7 @@
     <g id="c26r3">
       <!-- base rect -->
       <rect x="392" y="94" width="11" height="11" rx="2" ry="2"
-            fill="#161b22">
+            fill="#0e4429">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -4392,6 +4412,16 @@
                  begin="0.725s" dur="0.210s"
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
+      </rect>
+      <!-- glint overlay -->
+      <rect x="392" y="94" width="11" height="11" rx="2" ry="2"
+            fill="url(#glint-grad)" opacity="0" pointer-events="none">
+        <animate attributeName="opacity"
+                 values="0;0.95;0"
+                 keyTimes="0;0.4;1"
+                 begin="1.025s" dur="0.250s"
+                 fill="freeze" calcMode="spline"
+                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
       </rect>
     </g>
     <g id="c26r4">
@@ -4476,7 +4506,7 @@
     <g id="c27r0">
       <!-- base rect -->
       <rect x="406" y="52" width="11" height="11" rx="2" ry="2"
-            fill="#0e4429">
+            fill="#006d32">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -4509,7 +4539,7 @@
     <g id="c27r1">
       <!-- base rect -->
       <rect x="406" y="66" width="11" height="11" rx="2" ry="2"
-            fill="#161b22">
+            fill="#39d353" filter="url(#glow-green)">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -4528,11 +4558,21 @@
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
       </rect>
+      <!-- glint overlay -->
+      <rect x="406" y="66" width="11" height="11" rx="2" ry="2"
+            fill="url(#glint-grad)" opacity="0" pointer-events="none">
+        <animate attributeName="opacity"
+                 values="0;0.95;0"
+                 keyTimes="0;0.4;1"
+                 begin="1.100s" dur="0.250s"
+                 fill="freeze" calcMode="spline"
+                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
+      </rect>
     </g>
     <g id="c27r2">
       <!-- base rect -->
       <rect x="406" y="80" width="11" height="11" rx="2" ry="2"
-            fill="#161b22">
+            fill="#006d32">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -4551,11 +4591,21 @@
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
       </rect>
+      <!-- glint overlay -->
+      <rect x="406" y="80" width="11" height="11" rx="2" ry="2"
+            fill="url(#glint-grad)" opacity="0" pointer-events="none">
+        <animate attributeName="opacity"
+                 values="0;0.95;0"
+                 keyTimes="0;0.4;1"
+                 begin="1.075s" dur="0.250s"
+                 fill="freeze" calcMode="spline"
+                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
+      </rect>
     </g>
     <g id="c27r3">
       <!-- base rect -->
       <rect x="406" y="94" width="11" height="11" rx="2" ry="2"
-            fill="#0e4429">
+            fill="#006d32">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -4644,7 +4694,7 @@
     <g id="c27r6">
       <!-- base rect -->
       <rect x="406" y="136" width="11" height="11" rx="2" ry="2"
-            fill="#161b22">
+            fill="#0e4429">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -4663,11 +4713,21 @@
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
       </rect>
+      <!-- glint overlay -->
+      <rect x="406" y="136" width="11" height="11" rx="2" ry="2"
+            fill="url(#glint-grad)" opacity="0" pointer-events="none">
+        <animate attributeName="opacity"
+                 values="0;0.95;0"
+                 keyTimes="0;0.4;1"
+                 begin="0.975s" dur="0.250s"
+                 fill="freeze" calcMode="spline"
+                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
+      </rect>
     </g>
     <g id="c28r0">
       <!-- base rect -->
       <rect x="420" y="52" width="11" height="11" rx="2" ry="2"
-            fill="#006d32">
+            fill="#161b22">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -4686,21 +4746,11 @@
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
       </rect>
-      <!-- glint overlay -->
-      <rect x="420" y="52" width="11" height="11" rx="2" ry="2"
-            fill="url(#glint-grad)" opacity="0" pointer-events="none">
-        <animate attributeName="opacity"
-                 values="0;0.95;0"
-                 keyTimes="0;0.4;1"
-                 begin="1.150s" dur="0.250s"
-                 fill="freeze" calcMode="spline"
-                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
-      </rect>
     </g>
     <g id="c28r1">
       <!-- base rect -->
       <rect x="420" y="66" width="11" height="11" rx="2" ry="2"
-            fill="#39d353" filter="url(#glow-green)">
+            fill="#161b22">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -4719,21 +4769,11 @@
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
       </rect>
-      <!-- glint overlay -->
-      <rect x="420" y="66" width="11" height="11" rx="2" ry="2"
-            fill="url(#glint-grad)" opacity="0" pointer-events="none">
-        <animate attributeName="opacity"
-                 values="0;0.95;0"
-                 keyTimes="0;0.4;1"
-                 begin="1.125s" dur="0.250s"
-                 fill="freeze" calcMode="spline"
-                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
-      </rect>
     </g>
     <g id="c28r2">
       <!-- base rect -->
       <rect x="420" y="80" width="11" height="11" rx="2" ry="2"
-            fill="#006d32">
+            fill="#161b22">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -4752,21 +4792,11 @@
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
       </rect>
-      <!-- glint overlay -->
-      <rect x="420" y="80" width="11" height="11" rx="2" ry="2"
-            fill="url(#glint-grad)" opacity="0" pointer-events="none">
-        <animate attributeName="opacity"
-                 values="0;0.95;0"
-                 keyTimes="0;0.4;1"
-                 begin="1.100s" dur="0.250s"
-                 fill="freeze" calcMode="spline"
-                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
-      </rect>
     </g>
     <g id="c28r3">
       <!-- base rect -->
       <rect x="420" y="94" width="11" height="11" rx="2" ry="2"
-            fill="#006d32">
+            fill="#161b22">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -4785,21 +4815,11 @@
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
       </rect>
-      <!-- glint overlay -->
-      <rect x="420" y="94" width="11" height="11" rx="2" ry="2"
-            fill="url(#glint-grad)" opacity="0" pointer-events="none">
-        <animate attributeName="opacity"
-                 values="0;0.95;0"
-                 keyTimes="0;0.4;1"
-                 begin="1.075s" dur="0.250s"
-                 fill="freeze" calcMode="spline"
-                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
-      </rect>
     </g>
     <g id="c28r4">
       <!-- base rect -->
       <rect x="420" y="108" width="11" height="11" rx="2" ry="2"
-            fill="#0e4429">
+            fill="#161b22">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -4818,21 +4838,11 @@
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
       </rect>
-      <!-- glint overlay -->
-      <rect x="420" y="108" width="11" height="11" rx="2" ry="2"
-            fill="url(#glint-grad)" opacity="0" pointer-events="none">
-        <animate attributeName="opacity"
-                 values="0;0.95;0"
-                 keyTimes="0;0.4;1"
-                 begin="1.050s" dur="0.250s"
-                 fill="freeze" calcMode="spline"
-                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
-      </rect>
     </g>
     <g id="c28r5">
       <!-- base rect -->
       <rect x="420" y="122" width="11" height="11" rx="2" ry="2"
-            fill="#161b22">
+            fill="#0e4429">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -4851,11 +4861,21 @@
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
       </rect>
+      <!-- glint overlay -->
+      <rect x="420" y="122" width="11" height="11" rx="2" ry="2"
+            fill="url(#glint-grad)" opacity="0" pointer-events="none">
+        <animate attributeName="opacity"
+                 values="0;0.95;0"
+                 keyTimes="0;0.4;1"
+                 begin="1.025s" dur="0.250s"
+                 fill="freeze" calcMode="spline"
+                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
+      </rect>
     </g>
     <g id="c28r6">
       <!-- base rect -->
       <rect x="420" y="136" width="11" height="11" rx="2" ry="2"
-            fill="#0e4429">
+            fill="#161b22">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -4873,16 +4893,6 @@
                  begin="0.700s" dur="0.210s"
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
-      </rect>
-      <!-- glint overlay -->
-      <rect x="420" y="136" width="11" height="11" rx="2" ry="2"
-            fill="url(#glint-grad)" opacity="0" pointer-events="none">
-        <animate attributeName="opacity"
-                 values="0;0.95;0"
-                 keyTimes="0;0.4;1"
-                 begin="1.000s" dur="0.250s"
-                 fill="freeze" calcMode="spline"
-                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
       </rect>
     </g>
     <g id="c29r0">
@@ -4957,7 +4967,7 @@
     <g id="c29r3">
       <!-- base rect -->
       <rect x="434" y="94" width="11" height="11" rx="2" ry="2"
-            fill="#161b22">
+            fill="#0e4429">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -4975,6 +4985,16 @@
                  begin="0.800s" dur="0.210s"
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
+      </rect>
+      <!-- glint overlay -->
+      <rect x="434" y="94" width="11" height="11" rx="2" ry="2"
+            fill="url(#glint-grad)" opacity="0" pointer-events="none">
+        <animate attributeName="opacity"
+                 values="0;0.95;0"
+                 keyTimes="0;0.4;1"
+                 begin="1.100s" dur="0.250s"
+                 fill="freeze" calcMode="spline"
+                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
       </rect>
     </g>
     <g id="c29r4">
@@ -5003,7 +5023,7 @@
     <g id="c29r5">
       <!-- base rect -->
       <rect x="434" y="122" width="11" height="11" rx="2" ry="2"
-            fill="#0e4429">
+            fill="#161b22">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -5022,21 +5042,11 @@
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
       </rect>
-      <!-- glint overlay -->
-      <rect x="434" y="122" width="11" height="11" rx="2" ry="2"
-            fill="url(#glint-grad)" opacity="0" pointer-events="none">
-        <animate attributeName="opacity"
-                 values="0;0.95;0"
-                 keyTimes="0;0.4;1"
-                 begin="1.050s" dur="0.250s"
-                 fill="freeze" calcMode="spline"
-                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
-      </rect>
     </g>
     <g id="c29r6">
       <!-- base rect -->
       <rect x="434" y="136" width="11" height="11" rx="2" ry="2"
-            fill="#161b22">
+            fill="#39d353" filter="url(#glow-green)">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -5055,11 +5065,21 @@
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
       </rect>
+      <!-- glint overlay -->
+      <rect x="434" y="136" width="11" height="11" rx="2" ry="2"
+            fill="url(#glint-grad)" opacity="0" pointer-events="none">
+        <animate attributeName="opacity"
+                 values="0;0.95;0"
+                 keyTimes="0;0.4;1"
+                 begin="1.025s" dur="0.250s"
+                 fill="freeze" calcMode="spline"
+                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
+      </rect>
     </g>
     <g id="c30r0">
       <!-- base rect -->
       <rect x="448" y="52" width="11" height="11" rx="2" ry="2"
-            fill="#161b22">
+            fill="#39d353" filter="url(#glow-green)">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -5078,11 +5098,21 @@
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
       </rect>
+      <!-- glint overlay -->
+      <rect x="448" y="52" width="11" height="11" rx="2" ry="2"
+            fill="url(#glint-grad)" opacity="0" pointer-events="none">
+        <animate attributeName="opacity"
+                 values="0;0.95;0"
+                 keyTimes="0;0.4;1"
+                 begin="1.200s" dur="0.250s"
+                 fill="freeze" calcMode="spline"
+                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
+      </rect>
     </g>
     <g id="c30r1">
       <!-- base rect -->
       <rect x="448" y="66" width="11" height="11" rx="2" ry="2"
-            fill="#161b22">
+            fill="#0e4429">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -5100,6 +5130,16 @@
                  begin="0.875s" dur="0.210s"
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
+      </rect>
+      <!-- glint overlay -->
+      <rect x="448" y="66" width="11" height="11" rx="2" ry="2"
+            fill="url(#glint-grad)" opacity="0" pointer-events="none">
+        <animate attributeName="opacity"
+                 values="0;0.95;0"
+                 keyTimes="0;0.4;1"
+                 begin="1.175s" dur="0.250s"
+                 fill="freeze" calcMode="spline"
+                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
       </rect>
     </g>
     <g id="c30r2">
@@ -5128,7 +5168,7 @@
     <g id="c30r3">
       <!-- base rect -->
       <rect x="448" y="94" width="11" height="11" rx="2" ry="2"
-            fill="#0e4429">
+            fill="#161b22">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -5147,21 +5187,11 @@
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
       </rect>
-      <!-- glint overlay -->
-      <rect x="448" y="94" width="11" height="11" rx="2" ry="2"
-            fill="url(#glint-grad)" opacity="0" pointer-events="none">
-        <animate attributeName="opacity"
-                 values="0;0.95;0"
-                 keyTimes="0;0.4;1"
-                 begin="1.125s" dur="0.250s"
-                 fill="freeze" calcMode="spline"
-                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
-      </rect>
     </g>
     <g id="c30r4">
       <!-- base rect -->
       <rect x="448" y="108" width="11" height="11" rx="2" ry="2"
-            fill="#161b22">
+            fill="#26a641" filter="url(#glow-green)">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -5180,11 +5210,21 @@
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
       </rect>
+      <!-- glint overlay -->
+      <rect x="448" y="108" width="11" height="11" rx="2" ry="2"
+            fill="url(#glint-grad)" opacity="0" pointer-events="none">
+        <animate attributeName="opacity"
+                 values="0;0.95;0"
+                 keyTimes="0;0.4;1"
+                 begin="1.100s" dur="0.250s"
+                 fill="freeze" calcMode="spline"
+                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
+      </rect>
     </g>
     <g id="c30r5">
       <!-- base rect -->
       <rect x="448" y="122" width="11" height="11" rx="2" ry="2"
-            fill="#161b22">
+            fill="#26a641" filter="url(#glow-green)">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -5203,11 +5243,21 @@
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
       </rect>
+      <!-- glint overlay -->
+      <rect x="448" y="122" width="11" height="11" rx="2" ry="2"
+            fill="url(#glint-grad)" opacity="0" pointer-events="none">
+        <animate attributeName="opacity"
+                 values="0;0.95;0"
+                 keyTimes="0;0.4;1"
+                 begin="1.075s" dur="0.250s"
+                 fill="freeze" calcMode="spline"
+                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
+      </rect>
     </g>
     <g id="c30r6">
       <!-- base rect -->
       <rect x="448" y="136" width="11" height="11" rx="2" ry="2"
-            fill="#39d353" filter="url(#glow-green)">
+            fill="#006d32">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -5240,7 +5290,7 @@
     <g id="c31r0">
       <!-- base rect -->
       <rect x="462" y="52" width="11" height="11" rx="2" ry="2"
-            fill="#39d353" filter="url(#glow-green)">
+            fill="#161b22">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -5258,16 +5308,6 @@
                  begin="0.925s" dur="0.210s"
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
-      </rect>
-      <!-- glint overlay -->
-      <rect x="462" y="52" width="11" height="11" rx="2" ry="2"
-            fill="url(#glint-grad)" opacity="0" pointer-events="none">
-        <animate attributeName="opacity"
-                 values="0;0.95;0"
-                 keyTimes="0;0.4;1"
-                 begin="1.225s" dur="0.250s"
-                 fill="freeze" calcMode="spline"
-                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
       </rect>
     </g>
     <g id="c31r1">
@@ -5306,7 +5346,7 @@
     <g id="c31r2">
       <!-- base rect -->
       <rect x="462" y="80" width="11" height="11" rx="2" ry="2"
-            fill="#161b22">
+            fill="#0e4429">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -5325,11 +5365,21 @@
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
       </rect>
+      <!-- glint overlay -->
+      <rect x="462" y="80" width="11" height="11" rx="2" ry="2"
+            fill="url(#glint-grad)" opacity="0" pointer-events="none">
+        <animate attributeName="opacity"
+                 values="0;0.95;0"
+                 keyTimes="0;0.4;1"
+                 begin="1.175s" dur="0.250s"
+                 fill="freeze" calcMode="spline"
+                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
+      </rect>
     </g>
     <g id="c31r3">
       <!-- base rect -->
       <rect x="462" y="94" width="11" height="11" rx="2" ry="2"
-            fill="#161b22">
+            fill="#26a641" filter="url(#glow-green)">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -5347,6 +5397,16 @@
                  begin="0.850s" dur="0.210s"
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
+      </rect>
+      <!-- glint overlay -->
+      <rect x="462" y="94" width="11" height="11" rx="2" ry="2"
+            fill="url(#glint-grad)" opacity="0" pointer-events="none">
+        <animate attributeName="opacity"
+                 values="0;0.95;0"
+                 keyTimes="0;0.4;1"
+                 begin="1.150s" dur="0.250s"
+                 fill="freeze" calcMode="spline"
+                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
       </rect>
     </g>
     <g id="c31r4">
@@ -5385,7 +5445,7 @@
     <g id="c31r5">
       <!-- base rect -->
       <rect x="462" y="122" width="11" height="11" rx="2" ry="2"
-            fill="#26a641" filter="url(#glow-green)">
+            fill="#0e4429">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -5418,7 +5478,7 @@
     <g id="c31r6">
       <!-- base rect -->
       <rect x="462" y="136" width="11" height="11" rx="2" ry="2"
-            fill="#006d32">
+            fill="#0e4429">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -5474,7 +5534,7 @@
     <g id="c32r1">
       <!-- base rect -->
       <rect x="476" y="66" width="11" height="11" rx="2" ry="2"
-            fill="#0e4429">
+            fill="#161b22">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -5493,21 +5553,11 @@
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
       </rect>
-      <!-- glint overlay -->
-      <rect x="476" y="66" width="11" height="11" rx="2" ry="2"
-            fill="url(#glint-grad)" opacity="0" pointer-events="none">
-        <animate attributeName="opacity"
-                 values="0;0.95;0"
-                 keyTimes="0;0.4;1"
-                 begin="1.225s" dur="0.250s"
-                 fill="freeze" calcMode="spline"
-                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
-      </rect>
     </g>
     <g id="c32r2">
       <!-- base rect -->
       <rect x="476" y="80" width="11" height="11" rx="2" ry="2"
-            fill="#0e4429">
+            fill="#39d353" filter="url(#glow-green)">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -5540,7 +5590,7 @@
     <g id="c32r3">
       <!-- base rect -->
       <rect x="476" y="94" width="11" height="11" rx="2" ry="2"
-            fill="#26a641" filter="url(#glow-green)">
+            fill="#0e4429">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -5573,7 +5623,7 @@
     <g id="c32r4">
       <!-- base rect -->
       <rect x="476" y="108" width="11" height="11" rx="2" ry="2"
-            fill="#26a641" filter="url(#glow-green)">
+            fill="#0e4429">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -5606,7 +5656,7 @@
     <g id="c32r5">
       <!-- base rect -->
       <rect x="476" y="122" width="11" height="11" rx="2" ry="2"
-            fill="#0e4429">
+            fill="#161b22">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -5625,21 +5675,11 @@
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
       </rect>
-      <!-- glint overlay -->
-      <rect x="476" y="122" width="11" height="11" rx="2" ry="2"
-            fill="url(#glint-grad)" opacity="0" pointer-events="none">
-        <animate attributeName="opacity"
-                 values="0;0.95;0"
-                 keyTimes="0;0.4;1"
-                 begin="1.125s" dur="0.250s"
-                 fill="freeze" calcMode="spline"
-                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
-      </rect>
     </g>
     <g id="c32r6">
       <!-- base rect -->
       <rect x="476" y="136" width="11" height="11" rx="2" ry="2"
-            fill="#0e4429">
+            fill="#161b22">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -5657,16 +5697,6 @@
                  begin="0.800s" dur="0.210s"
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
-      </rect>
-      <!-- glint overlay -->
-      <rect x="476" y="136" width="11" height="11" rx="2" ry="2"
-            fill="url(#glint-grad)" opacity="0" pointer-events="none">
-        <animate attributeName="opacity"
-                 values="0;0.95;0"
-                 keyTimes="0;0.4;1"
-                 begin="1.100s" dur="0.250s"
-                 fill="freeze" calcMode="spline"
-                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
       </rect>
     </g>
     <g id="c33r0">
@@ -5718,7 +5748,7 @@
     <g id="c33r2">
       <!-- base rect -->
       <rect x="490" y="80" width="11" height="11" rx="2" ry="2"
-            fill="#39d353" filter="url(#glow-green)">
+            fill="#161b22">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -5737,21 +5767,11 @@
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
       </rect>
-      <!-- glint overlay -->
-      <rect x="490" y="80" width="11" height="11" rx="2" ry="2"
-            fill="url(#glint-grad)" opacity="0" pointer-events="none">
-        <animate attributeName="opacity"
-                 values="0;0.95;0"
-                 keyTimes="0;0.4;1"
-                 begin="1.225s" dur="0.250s"
-                 fill="freeze" calcMode="spline"
-                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
-      </rect>
     </g>
     <g id="c33r3">
       <!-- base rect -->
       <rect x="490" y="94" width="11" height="11" rx="2" ry="2"
-            fill="#0e4429">
+            fill="#161b22">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -5770,21 +5790,11 @@
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
       </rect>
-      <!-- glint overlay -->
-      <rect x="490" y="94" width="11" height="11" rx="2" ry="2"
-            fill="url(#glint-grad)" opacity="0" pointer-events="none">
-        <animate attributeName="opacity"
-                 values="0;0.95;0"
-                 keyTimes="0;0.4;1"
-                 begin="1.200s" dur="0.250s"
-                 fill="freeze" calcMode="spline"
-                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
-      </rect>
     </g>
     <g id="c33r4">
       <!-- base rect -->
       <rect x="490" y="108" width="11" height="11" rx="2" ry="2"
-            fill="#0e4429">
+            fill="#161b22">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -5802,16 +5812,6 @@
                  begin="0.875s" dur="0.210s"
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
-      </rect>
-      <!-- glint overlay -->
-      <rect x="490" y="108" width="11" height="11" rx="2" ry="2"
-            fill="url(#glint-grad)" opacity="0" pointer-events="none">
-        <animate attributeName="opacity"
-                 values="0;0.95;0"
-                 keyTimes="0;0.4;1"
-                 begin="1.175s" dur="0.250s"
-                 fill="freeze" calcMode="spline"
-                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
       </rect>
     </g>
     <g id="c33r5">
@@ -7243,7 +7243,7 @@
     <g id="c42r4">
       <!-- base rect -->
       <rect x="616" y="108" width="11" height="11" rx="2" ry="2"
-            fill="#161b22">
+            fill="#0e4429">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -7261,6 +7261,16 @@
                  begin="1.100s" dur="0.210s"
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
+      </rect>
+      <!-- glint overlay -->
+      <rect x="616" y="108" width="11" height="11" rx="2" ry="2"
+            fill="url(#glint-grad)" opacity="0" pointer-events="none">
+        <animate attributeName="opacity"
+                 values="0;0.95;0"
+                 keyTimes="0;0.4;1"
+                 begin="1.400s" dur="0.250s"
+                 fill="freeze" calcMode="spline"
+                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
       </rect>
     </g>
     <g id="c42r5">
@@ -7575,7 +7585,7 @@
     <g id="c44r4">
       <!-- base rect -->
       <rect x="644" y="108" width="11" height="11" rx="2" ry="2"
-            fill="#0e4429">
+            fill="#161b22">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -7593,16 +7603,6 @@
                  begin="1.150s" dur="0.210s"
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
-      </rect>
-      <!-- glint overlay -->
-      <rect x="644" y="108" width="11" height="11" rx="2" ry="2"
-            fill="url(#glint-grad)" opacity="0" pointer-events="none">
-        <animate attributeName="opacity"
-                 values="0;0.95;0"
-                 keyTimes="0;0.4;1"
-                 begin="1.450s" dur="0.250s"
-                 fill="freeze" calcMode="spline"
-                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
       </rect>
     </g>
     <g id="c44r5">
@@ -8574,7 +8574,7 @@
     <g id="c50r5">
       <!-- base rect -->
       <rect x="728" y="122" width="11" height="11" rx="2" ry="2"
-            fill="#161b22">
+            fill="#0e4429">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -8592,6 +8592,16 @@
                  begin="1.275s" dur="0.210s"
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
+      </rect>
+      <!-- glint overlay -->
+      <rect x="728" y="122" width="11" height="11" rx="2" ry="2"
+            fill="url(#glint-grad)" opacity="0" pointer-events="none">
+        <animate attributeName="opacity"
+                 values="0;0.95;0"
+                 keyTimes="0;0.4;1"
+                 begin="1.575s" dur="0.250s"
+                 fill="freeze" calcMode="spline"
+                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
       </rect>
     </g>
     <g id="c50r6">
@@ -8735,7 +8745,7 @@
     <g id="c51r5">
       <!-- base rect -->
       <rect x="742" y="122" width="11" height="11" rx="2" ry="2"
-            fill="#0e4429">
+            fill="#161b22">
         <!-- reveal: fade in -->
         <animate attributeName="opacity"
                  values="0;1"
@@ -8753,16 +8763,6 @@
                  begin="1.300s" dur="0.210s"
                  fill="freeze" calcMode="spline"
                  keySplines="0.34 1.56 0.64 1" keyTimes="0;1"/>
-      </rect>
-      <!-- glint overlay -->
-      <rect x="742" y="122" width="11" height="11" rx="2" ry="2"
-            fill="url(#glint-grad)" opacity="0" pointer-events="none">
-        <animate attributeName="opacity"
-                 values="0;0.95;0"
-                 keyTimes="0;0.4;1"
-                 begin="1.600s" dur="0.250s"
-                 fill="freeze" calcMode="spline"
-                 keySplines="0.25 0 0.25 1;0.25 0 0.25 1"/>
       </rect>
     </g>
     <g id="c51r6">
